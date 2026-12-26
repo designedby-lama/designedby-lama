@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Lama! 👋
 
-<!--
-**designedby-lama/designedby-lama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Flutter Developer | UI/UX Designer**
 
-Here are some ideas to get you started:
+I'm a Web & Mobile Application Development graduate who combines design and code to turn ideas into user-friendly digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 📱 Building mobile and web apps with Flutter
+- 🎨 Passionate about UI/UX design
+- 🤖 Interested in AI and automation
+
+## 🛠️ Skills & Technologies
+- **Development:** Flutter, Dart, HTML, CSS, JavaScript
+- **Design:** UI/UX Design
+- **Tools:** Git, GitHub, AI Tools
+
+## 🌱 Currently
+Building my portfolio and exploring new technologies.
+
+## 📫 Let's Connect
+- [LinkedIn](https://www.linkedin.com/in/lama-asiri/)
